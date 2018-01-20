@@ -1,0 +1,1 @@
+To download the software for the TalonSRX's, go to this website[CTRE Phoenix Download](http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources), and find "CTRE Phoenix Framework Installer".  Unzip the downloaded folder and run the installer.
