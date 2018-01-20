@@ -31,4 +31,5 @@ When you want to push something to your personal repository and submit a pull re
 3. Where the box says URI, change it (if necessary) to your personal repository (https://github.com/YourGitHubUsername/BadRobot2018)
 4. Once that is done, go down to Add..., then type "master" and click on the option in the dropdown menu. The line should read "refs/heads/master". This is normal, and you want this to happen. Do the same with the line below it and check Force Update. The final line should read "+refs/heads/master:refs/heads/master". DO NOT MESS WITH THIS LINE! Click OK, then Save and Push.
 5. Almost done. Now, right click the project -> Team -> Pull. Now the code should be on your local repository.
+
 When you want to pull from the main repo: Do the same thing as above, except go to Team -> Remote -> Configure Fetch from Upstream. In the URI, you want the URI for the main repo (https://github.com/BadRobots1014/BadRobot2018). Do the same thing for the ref mappings, and click Save and Fetch. This should pull the code onto your local repository. If it doesn't let one of the leads know.
