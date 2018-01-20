@@ -1,0 +1,1 @@
+Eclipse is the IDE we use to write our code. Install it here [Installing Eclipse](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/599681-installing-eclipse-c-java).  Remember to follow the instructions for Java.  Make sure to install the development plugins and keep them updated.
